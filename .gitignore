@@ -1,0 +1,44 @@
+# SBT / Build artifacts
+target/
+project/target/
+project/project/
+.bsp/
+build/
+
+# SpinalHDL simulation workspace & waveforms
+simWorkspace/
+*.vcd
+*.fst
+*.gtkw
+
+# Exported quantized binary parameters & model checkpoints
+param/
+src/FireFly-T/param/
+*.pth
+*.pth.tar
+*.ckpt
+
+# Training logs & datasets
+train/logs/
+train/runs/
+train/datasets/
+datasets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# macOS / OS
+.DS_Store
+Thumbs.db

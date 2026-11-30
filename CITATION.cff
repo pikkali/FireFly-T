@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you use FireFly-T in your research, please cite the following IEEE Transactions on Computers paper."
+title: "FireFly-T: High-Throughput Sparsity Exploitation for Spiking Transformer Acceleration With Dual-Engine Overlay Architecture"
+type: software
+license: MIT
+repository-code: "https://github.com/pikkali/FireFly-T"
+url: "https://ieeexplore.ieee.org/document/11432885"
+keywords:
+  - Spiking Transformer
+  - Spiking Neural Networks
+  - Spikingformer
+  - FPGA Accelerator
+  - SpinalHDL
+  - Fine-Grained Sparsity
+  - Dual-Engine Overlay Architecture
+  - Hardware Accelerator
+  - Xilinx KV260
+  - DSP48E2
+authors:
+  - family-names: Li
+    given-names: Tenglong
+    orcid: "https://orcid.org/0009-0007-3266-2075"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Li
+    given-names: Jindong
+    orcid: "https://orcid.org/0000-0002-4009-916X"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Shen
+    given-names: Guobin
+    orcid: "https://orcid.org/0000-0002-4069-2107"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Zhao
+    given-names: Dongcheng
+    orcid: "https://orcid.org/0000-0002-0593-8650"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences"
+  - family-names: Zhang
+    given-names: Qian
+    orcid: "https://orcid.org/0000-0001-5314-4233"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Zeng
+    given-names: Yi
+    orcid: "https://orcid.org/0000-0002-9595-9091"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences"
+preferred-citation:
+  type: article
+  title: "FireFly-T: High-Throughput Sparsity Exploitation for Spiking Transformer Acceleration With Dual-Engine Overlay Architecture"
+  journal: "IEEE Transactions on Computers"
+  year: 2026
+  month: 6
+  volume: 75
+  issue: 6
+  start: 2185
+  end: 2199
+  doi: "10.1109/TC.2026.3672901"
+  url: "https://ieeexplore.ieee.org/document/11432885"
+  authors:
+    - family-names: Li
+      given-names: Tenglong
+    - family-names: Li
+      given-names: Jindong
+    - family-names: Shen
+      given-names: Guobin
+    - family-names: Zhao
+      given-names: Dongcheng
+    - family-names: Zhang
+      given-names: Qian
+    - family-names: Zeng
+      given-names: Yi
